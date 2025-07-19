@@ -8,3 +8,6 @@ Alternatively, you can use the `/bafk configure caption <lang> <key> <new-captio
 
 ## Before version 1.1.0
 The language files only exist in the JAR file. To edit captions, you need to use a tool like WinRAR to open the file, edit the files directly in there and then restart the server.
+
+## Restore default files. (Since version 1.1.0)
+To restore the default captions, simply delete the `plugins/bungeeafk/lang` directory and run `/bafk lang reload`. This will load the default files back into the directory and cache all default captions.
