@@ -1,5 +1,3 @@
-# How To Configure BungeeAFK
-
 BungeeAFK comes with a lot of customization options, allowing you to tailor the plugin to your server's needs.
 Below is a guide on how to configure BungeeAFK effectively.
 
